@@ -1,0 +1,6 @@
+{
+  "name": "threejs-scene-auditor",
+  "version": "0.1.0",
+  "license": "MIT",
+  "description": "Lightweight WebGL and Three.js scene audit helper"
+}
